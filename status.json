@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-30 20:04 KST",
+  "updated_at": "2026-12-31 03:26 KST",
   "tasks": [
+    {
+      "title": "브루펍 사례 노트 — 2026-12-30 맥주 외 수익: Single Hill Brewing (Yakima, 미국)",
+      "dept": "기획·인허가팀",
+      "ai": "Muse (검증/정리)",
+      "status": "완료",
+      "phase": "Phase 1 (계약양조/펍)",
+      "bubble": "저녁에만 쓰이던 탭룸에 기존 지역 카페를 들여, 커피가 공간 매출의 약 4분의 1을 맡게 한 사례입니다."
+    },
     {
       "title": "브루펍 사례 노트 — 2026-12-28 단골·멤버십·커뮤니티: Black Star Co-op Pub & Brewery",
       "dept": "기획·인허가팀",
