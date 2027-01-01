@@ -1,6 +1,14 @@
 {
-  "updated_at": "2027-01-01 17:54 KST",
+  "updated_at": "2027-01-02 02:06 KST",
   "tasks": [
+    {
+      "title": "브루펍 사례 노트 — 2027-01-01 재즈·이벤트·공간 운영: Succession Fermentory at A Man Full of Trouble (Philadelphia, 미국)",
+      "dept": "기획·인허가팀",
+      "ai": "Muse (검증/정리)",
+      "status": "완료",
+      "phase": "Phase 1 (계약양조/펍)",
+      "bubble": "25석 테이스팅룸이 매주 무료 정기 즉흥연주로 습관을 만들고, 특별 주말에는 세트별 티켓으로 같은 좌석을 여러 번 돌리는 이원 구조입니다."
+    },
     {
       "title": "브루펍 사례 노트 — 2026-12-30 맥주 외 수익: Single Hill Brewing (Yakima, 미국)",
       "dept": "기획·인허가팀",
